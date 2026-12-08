@@ -1,5 +1,9 @@
 [general]
-contrib=contrib-title-conventional-commits
+# Cleanup commits are rejected only by range invocations that pass
+# ignore-*-commits=false (.github/workflows/commit_message_checker.yml);
+# gitlint with this file alone must keep accepting `git commit --fixup`,
+# so ignore-*-commits stays out of here.
+contrib=contrib-title-conventional-commits,contrib-disallow-cleanup-commits
 ignore=body-min-length,body-is-missing
 regex-style-search=True
 
