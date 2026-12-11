@@ -7,8 +7,6 @@ cat /dev/stdin | rg --engine pcre2 --invert-match \
     `# https://progress.opensuse.org/issues/29289` \
     -e 'warn\].*\/needles\/.*: No such file or directory' \
     -e 'error] Could not parse needle:.*' \
-    `# https://progress.opensuse.org/issues/29481` \
-    -e ':error\] .*DBI Exception.*ERROR:  invalid input syntax for integer.* at .*Controller/Test.pm' \
     `# https://progress.opensuse.org/issues/40007` \
     -e 'warn\].*A message received from unknown worker connection' \
     `# https://progress.opensuse.org/issues/53405` \
